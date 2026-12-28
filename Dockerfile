@@ -1,4 +1,4 @@
-FROM python:3.12.11-slim-bullseye
+FROM python:3.13.18-slim-trixie
 
 # Default build: install  ffmpeg for podcast trimming
 ARG INCLUDE_FFMPEG=true
