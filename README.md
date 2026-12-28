@@ -19,7 +19,7 @@ We currently build and release docker images for the latest  `tonie-podcast-sync
 
 | Docker image tag | `tonie-podcast-sync` version |
 | --------------- | --------------------- |
-| [`:3.4.0`](https://hub.docker.com/layers/goldbricklemon/tonie-podcast-sync/3.4.0/images/sha256-982659bde4be9f69674f6a3e5a8431d67ba0e6f313f4a4a70127a83a3a1f98f7) | [`v3.4.0`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.4.0) |
+| `:3.4.2` | [`v3.4.2`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.4.2) |
 | [`:3.3.3`](https://hub.docker.com/layers/goldbricklemon/tonie-podcast-sync/3.3.3/images/sha256-4c98bb6f92da74f1a266a881c10695f5f376ae367ed276ae7117b5da33d3ee03)        | [`v3.3.3`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.3.3) |
 | [`:nightly`](https://hub.docker.com/layers/goldbricklemon/tonie-podcast-sync/nightly/images/sha256-d2627b40f29d23bb01a01ad7305474551d5fbc11d3a6d49a40a8a9973d3036db)      | [`@main`](https://github.com/alexhartm/tonie-podcast-sync/tree/main) |
 
