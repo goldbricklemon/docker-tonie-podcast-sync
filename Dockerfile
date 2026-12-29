@@ -13,7 +13,7 @@ RUN apt-get update && \
     if [ "$INCLUDE_FFMPEG" = "true" ]; then \
         apt-get -y --no-install-recommends install ffmpeg; \
     fi && \
-    apt-get -y --no-install-recommends install cron gcc && \
+    apt-get -y --no-install-recommends install cron build-essential gcc  && \
     if [ "$TPS_VERSION" = "main" ]; then \
         apt-get -y --no-install-recommends install git && \
         git clone --depth 1 https://github.com/alexhartm/tonie-podcast-sync.git /tmp/tps && \
@@ -22,8 +22,8 @@ RUN apt-get update && \
     else \
         pip install --root-user-action ignore tonie-podcast-sync==${TPS_VERSION}; \
     fi && \
-    apt-get -y uninstall gcc; \
-    apt-get -y autoremove; \
+    apt-get -y remove gcc &&\
+    apt-get -y autoremove &&\
     mkdir -p /root/.toniepodcastsync
 
 WORKDIR /src
