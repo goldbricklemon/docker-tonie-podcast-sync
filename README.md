@@ -19,14 +19,18 @@ We currently build and release docker images for the latest  `tonie-podcast-sync
 
 | Docker image tag | `tonie-podcast-sync` version |
 | --------------- | --------------------- |
-| `:3.4.2` | [`v3.4.2`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.4.2) |
-| [`:3.3.3`](https://hub.docker.com/layers/goldbricklemon/tonie-podcast-sync/3.3.3/images/sha256-4c98bb6f92da74f1a266a881c10695f5f376ae367ed276ae7117b5da33d3ee03)        | [`v3.3.3`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.3.3) |
+| [`:3.4.2`](https://hub.docker.com/repository/docker/goldbricklemon/tonie-podcast-sync/tags/3.4.2/sha256-b61a7d84780f12b967a00125f2f2edf402656ff32747a4b7d67092175f7155b8) / [`:latest`](https://hub.docker.com/repository/docker/goldbricklemon/tonie-podcast-sync/tags/3.4.2/sha256-b61a7d84780f12b967a00125f2f2edf402656ff32747a4b7d67092175f7155b8) | [`v3.4.2`](https://github.com/alexhartm/tonie-podcast-sync/releases/tag/v.3.4.2) |
 | [`:nightly`](https://hub.docker.com/layers/goldbricklemon/tonie-podcast-sync/nightly/images/sha256-d2627b40f29d23bb01a01ad7305474551d5fbc11d3a6d49a40a8a9973d3036db)      | [`@main`](https://github.com/alexhartm/tonie-podcast-sync/tree/main) |
 
 
 ### Image Variant `-noffmpeg`
 
 The regular container version comes with `ffmpeg` installed, to support the podcast-trimming feature of TPS. This comes at the price of making the container image unreasonably large (~200MB). Hence, the `-noffmpeg` varaint of all images without `ffmepg` installed (~70MB image). Just don't use it if you make use of podcast trimming.
+
+| `-noffmpeg` Docker image tags | 
+| --------------- |
+| [`:3.4.2-noffmpeg`](https://hub.docker.com/repository/docker/goldbricklemon/tonie-podcast-sync/tags/3.4.2-noffmpeg/sha256:8505f264686802fe2f956debdb20db83da63d66eae67d12c8572076a4e09b22f) / [`:latest-noffmpeg`](https://hub.docker.com/repository/docker/goldbricklemon/tonie-podcast-sync/tags/3.4.2-noffmpeg/sha256:8505f264686802fe2f956debdb20db83da63d66eae67d12c8572076a4e09b22f) | 
+| [`:nightly-noffmpeg`](https://hub.docker.com/repository/docker/goldbricklemon/tonie-podcast-sync/tags/nightly-noffmpeg/sha256:88584a1c698e320e04a780cfc2af6cf2941ee01bb1acea787e5edc4133222eb7)      |
 
 
 ## Running
@@ -114,5 +118,4 @@ Truth be told, this container is pretty much a glorified containerized `cron` th
   * Run as non-root user (will lead to breaking changes, so no priority for now)
     
 ## Builds Upon / Thanks To
-- moritj29's [tonie_api](https://github.com/moritzj29/tonie_api)
 - alexhartm's [tonie-podcast-sync](https://github.com/alexhartm/tonie-podcast-sync)
