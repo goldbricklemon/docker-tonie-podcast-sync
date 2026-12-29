@@ -26,7 +26,7 @@ We currently build and release docker images for the latest  `tonie-podcast-sync
 
 ### Image Variant `-noffmpeg`
 
-The regular container version comes with `ffmpeg` installed, to support the podcast-trimming feature of TPS. This comes at the price of making the container image unreasonably large. Hence, the `-noffmpeg` varaint of all images without `ffmepg` installed. Just don't use it if you make use of podcast trimming.
+The regular container version comes with `ffmpeg` installed, to support the podcast-trimming feature of TPS. This comes at the price of making the container image unreasonably large (~200MB). Hence, the `-noffmpeg` varaint of all images without `ffmepg` installed (~70MB image). Just don't use it if you make use of podcast trimming.
 
 
 ## Running
